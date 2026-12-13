@@ -21,12 +21,12 @@ if [ $result -ne 0 ]; then
 fi
 echo ""
 pwd
-if ! (disable-checkout-persist-credentials && pnx pnpm@latest self-update && pnpm clean --lockfile && pnpm install -r && pnpm up -r --include-github-actions -L && pnpm audit --fix override && pnpm up -r && pnpm lint && pnpm build && pnpm install -r --no-frozen-lockfile); then
+if ! (disable-checkout-persist-credentials && pnx pnpm@latest self-update && pnpm clean --lockfile && pnpm install -r && pnpm up -r --include-github-actions -L && pnpm audit --fix override && pnpm up -r && pnpm lint-fix && pnpm build && pnpm install -r --no-frozen-lockfile); then
   cd "${CUR}" || exit
   exit 1
 fi
 
-if ! (cd "${CURRENT}"/src-tauri || exit && cargo update); then
+if ! (cd "${CURRENT}"/src-tauri || exit && cargo update && cargo fmt && cargo clippy && cargo build); then
   cd "${CUR}" || exit
   exit $result
 fi

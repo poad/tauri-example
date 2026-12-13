@@ -8,10 +8,15 @@ allowBuilds:
 
 blockExoticSubdeps: true
 
-minimumReleaseAge: 10080 # 7 days in minutes
+cargo:
+  enabled: true
+registries:
+  https://index.crates.io/:
+    ecosystem: cargo
 
+minimumReleaseAge: 10080 # 7 days in minutes
 minimumReleaseAgeExclude:
-  - pnpm@12.28.0
+  - pnpm@12.29.0
   - node@26.15.0
 
   - '@solidjs/signals@2.0.5'
@@ -29,3 +34,14 @@ publishBranch: main
 strictPeerDependencies: false
 
 trustPolicy: no-downgrade
+permissions:
+  '@solidjs/web':
+    skills: true
+  solid-js:
+    skills: [reactivity-diagnostics, solid-2.0, solid-2.0-cheatsheet]
+skills:
+  dirs:
+    - .agent/skills
+    - .agents/skills
+    - .claude/skills
+    - .github/skills

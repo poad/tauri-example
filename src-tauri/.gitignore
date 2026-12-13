@@ -3,3 +3,6 @@
 /target/
 
 .idea
+
+.pnpm/crates/*
+!.pnpm/crates/config.toml
