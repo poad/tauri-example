@@ -38,4 +38,9 @@ if ! (cd "${CURRENT}" || exit && pnpm build && pnpm tauri build --ci && git comm
   exit 1
 fi
 
+if ! (rm -rf "${CURRENT}"/src-tauri/target); then
+  cd "${CUR}" || exit
+  exit 1
+fi
+
 cd "${CUR}" || exit
