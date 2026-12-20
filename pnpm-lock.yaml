@@ -193,10 +193,10 @@ importers:
     dependencies:
       '@solidjs/router':
         specifier: ^2.0.1
-        version: 2.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5)
+        version: 2.0.1(@solidjs/web@2.0.6(solid-js@2.0.6))(solid-js@2.0.6)
       '@solidjs/web':
-        specifier: ^2.0.5
-        version: 2.0.5(solid-js@2.0.5)
+        specifier: ^2.0.6
+        version: 2.0.6(solid-js@2.0.6)
       '@tauri-apps/api':
         specifier: ^2.13.0
         version: 2.13.0
@@ -217,20 +217,20 @@ importers:
         version: 2.1.3
       solid-icons:
         specifier: ^2.0.0
-        version: 2.0.0(solid-js@2.0.5)
+        version: 2.0.0(solid-js@2.0.6)
       solid-js:
-        specifier: ^2.0.5
-        version: 2.0.5
+        specifier: ^2.0.6
+        version: 2.0.6
     devDependencies:
       '@solidjs/vite-plugin':
         specifier: ^3.0.1
-        version: 3.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(@testing-library/jest-dom@8.0.0(@testing-library/dom@10.4.2)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0))))(solid-js@2.0.5)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0))
+        version: 3.0.1(@solidjs/web@2.0.6(solid-js@2.0.6))(@testing-library/jest-dom@8.0.0(@testing-library/dom@10.4.2)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0))))(solid-js@2.0.6)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0))
       '@tailwindcss/postcss':
         specifier: ^4.3.5
         version: 4.3.5
       '@tauri-apps/cli':
-        specifier: ^2.13.0
-        version: 2.13.0
+        specifier: ^2.13.1
+        version: 2.13.1
       '@testing-library/jest-dom':
         specifier: ^8.0.0
         version: 8.0.0(@testing-library/dom@10.4.2)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)))
@@ -244,8 +244,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       node:
-        specifier: runtime:^26.15.0
-        version: runtime:26.15.0
+        specifier: runtime:^26.15.1
+        version: runtime:26.15.1
       oxfmt:
         specifier: ^0.82.0
         version: 0.82.0
@@ -727,8 +727,8 @@ packages:
       filesystem-routing:
         optional: true
 
-  '@solidjs/signals@2.0.5':
-    resolution: {integrity: sha512-oiqlo1pQYs6YjXqmdHv7Iw8K8LPUeez0JHrLCViZg7JfPGyF+0yTjPLoI9tsW6GIla6dPwFuVX+1ChSWpuGugQ==}
+  '@solidjs/signals@2.0.6':
+    resolution: {integrity: sha512-AY8ZIcCPLAuS0MBX0QhDUtZmrah6rvfqIoUYoepDhugQG2IcCJ/qLpmwl+6uilF9K6Rn4ZT1OMqtq1ucgqJ2Dg==}
     engines: {node: '>=22.12.0'}
 
   '@solidjs/vite-plugin@3.0.1':
@@ -752,11 +752,11 @@ packages:
       '@testing-library/jest-dom':
         optional: true
 
-  '@solidjs/web@2.0.5':
-    resolution: {integrity: sha512-Ko6SGud0TeytNFpho1jw4O86cUjZkSUdOqY8OR150LSzqTu8e5CsA1fWZdcSwrH9hmqM3Ky9wRr/E+yG+LiDrg==}
+  '@solidjs/web@2.0.6':
+    resolution: {integrity: sha512-UqhMQIU38ErYq4hGEVnGNzXCkr0I3uOJ4lSEtg2nnd4U9Zi7KkBoxrSZi38AZ1SlZSEKzrbCNcNqAF9BkeDPYQ==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
-      solid-js: ^2.0.5
+      solid-js: ^2.0.6
 
   '@tailwindcss/node@4.3.5':
     resolution: {integrity: sha512-yT53FzV4ke0cr/BguDxhWMpm5MJu1O2muzk+tKw6lKHjODAsYArBbWwFbJiaksfzFv1tpkO9QHGzmfs1hJT66g==}
@@ -852,79 +852,79 @@ packages:
   '@tauri-apps/api@2.13.0':
     resolution: {integrity: sha512-O0uLpOZcFxbHMtkSv8sE6WNTuoUu4pOHtKQn0R6GPAFNJaOgaFa+LrR3emw1jRWA9ebVC8PZUS3Q2p881yFNrA==}
 
-  '@tauri-apps/cli-darwin-arm64@2.13.0':
-    resolution: {integrity: sha512-xqWG7E1j6HEcU0ZMXIxNP5MqtR3LKfvb+6iH5bvG6e3QgpaEP1Syz/j1fnX7M55Raqi6Rs4FJGTHlsG8C65Mtg==}
+  '@tauri-apps/cli-darwin-arm64@2.13.1':
+    resolution: {integrity: sha512-tO1ccskWjKL93g2o4Qw6NxWQ8zV9EnVMzhjmGQ5neW/H7++sZxYIac3ZhHEVyMtxTrmWZVh+oH+m1xYFDrY7sg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@tauri-apps/cli-darwin-x64@2.13.0':
-    resolution: {integrity: sha512-L4WEEqEc7WH3KFCnbpSUnlPud5Qs/CQ+i1USaOvhwTy3PO3JpeW1sTKB7WKUG9QeGke7tE1KL8liVd8/3lpqgg==}
+  '@tauri-apps/cli-darwin-x64@2.13.1':
+    resolution: {integrity: sha512-h9c+VZtlbKSbROsfbfbx7KP8c9uygLz4F2XySO3Bk7h+W33G5LTMF5pMGvciVY3JlngQpIe3W4rydIDg7BPiuQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@tauri-apps/cli-linux-arm-gnueabihf@2.13.0':
-    resolution: {integrity: sha512-SRjozN64oQgs1I8ErMsNqTKmlSSyAQ9yVM7X+0FUkZQ0isqx42qOzJ02HkKhoEG/+ucZ15HjsL+LEe0ooFjxVg==}
+  '@tauri-apps/cli-linux-arm-gnueabihf@2.13.1':
+    resolution: {integrity: sha512-WosgxkgUFoMz0XjZSRzR1vZRaA0mpssVQzmf2VslYDnOB/XM7NfkFNR3dz35FhI5qFq2/zeRBrJosXMkK7gdRg==}
     engines: {node: '>= 10'}
     cpu: [arm]
     os: [linux]
 
-  '@tauri-apps/cli-linux-arm64-gnu@2.13.0':
-    resolution: {integrity: sha512-ZZWiHcyrtLCCoUdfOBVWazKwDtc/c09BXrxziXcL2lUSnUBOWpzd9ROo0EzNDGDJEFB8S4cQHx+wRG6GL2MyFA==}
+  '@tauri-apps/cli-linux-arm64-gnu@2.13.1':
+    resolution: {integrity: sha512-kR7W7lELOx6FEYd/cRZuIO1qK1awXoFn40r48koTfQLSb21vLu9PoZl/X+R5YADCB0AU+Eb1KDfApIB5+sCHbw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@tauri-apps/cli-linux-arm64-musl@2.13.0':
-    resolution: {integrity: sha512-0W9GgBF155WPbcVnYJHxDxVXDM/gYSywGKfGZIQrMMLv03AqeMcc+mxz4/NZBT5FO36jHPxhy8VNiy0yk+qfzQ==}
+  '@tauri-apps/cli-linux-arm64-musl@2.13.1':
+    resolution: {integrity: sha512-NzRx+LrGMY/u5hW+h/sAbBqe0r36sSGm4GjUaarT28Pnpstul7KTSdCMUiCJQToln6Nd462QpUg1I810ejbnzA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@tauri-apps/cli-linux-riscv64-gnu@2.13.0':
-    resolution: {integrity: sha512-1kKCOh768IIoqgE4o7g5zhi5SnbzqW8p82RmPcg8zFYLb17+LNwvMzpJexUWqIM2U2QkbT8rH0wfcjiaR6rTDA==}
+  '@tauri-apps/cli-linux-riscv64-gnu@2.13.1':
+    resolution: {integrity: sha512-a1v72wjti1IMfG7xpMsqPmMyZ+c2886ExQI291SBDfDZgTbWKYd6NdXrK0jrRGUk09guHJ+AdMPLdhtqhKmzMw==}
     engines: {node: '>= 10'}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@tauri-apps/cli-linux-x64-gnu@2.13.0':
-    resolution: {integrity: sha512-Riq+64bPGAFoLjgnqcslFIb0Rijnm5oCjLCX6xZETWClNPMADmHflCyNwLO7XO3s97Uv6ZX2yTnpwULAyII08A==}
+  '@tauri-apps/cli-linux-x64-gnu@2.13.1':
+    resolution: {integrity: sha512-zwjFjOipdz2X6W9H77yCQGPVPrHy7qQheYKzVXXXoQR39IWsSqylgjgIZ+atq/HOoaEMyn5OxnhggHgjB7NgUg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@tauri-apps/cli-linux-x64-musl@2.13.0':
-    resolution: {integrity: sha512-xbkW27qp9+YrU1pLebEJy300jH9NtUWEAMpMsCYS3KiZ00jv9ui3p26YWINhTgo+Yj53CDTK9B7ROViCKAluqQ==}
+  '@tauri-apps/cli-linux-x64-musl@2.13.1':
+    resolution: {integrity: sha512-EWHL1zb0dzwohPR1mZb101qMzx+xW6aKHAwvGggnjTfMirksql9yj55+y7lCdDQ8gEC1SbhW6pgc7+2sHmQoiA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@tauri-apps/cli-win32-arm64-msvc@2.13.0':
-    resolution: {integrity: sha512-gjjU8TYHXPenmQvmdvJYwGX1KNHBG/3dXviJvBuX2S1hV4uOFMulTVWnPKPn3N/HgfCn0p5+7HzPKKobdNAfSg==}
+  '@tauri-apps/cli-win32-arm64-msvc@2.13.1':
+    resolution: {integrity: sha512-NT8LAAH6WrSGfnLgF+LKCoNlXWzzsRw/dwO2zFt3c583JZhMKrHu+ClDwgkOe3L/erzlTTNSzsYIe3OnNROUXg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@tauri-apps/cli-win32-ia32-msvc@2.13.0':
-    resolution: {integrity: sha512-9Ln67dSuuIaVJAhdvOnJOtD9gQxeHCvhQ6OcbkxaM0EZu1Ed1ZqxImpyVBov6c7AJfzpollO93i7ZXJGsnYMtQ==}
+  '@tauri-apps/cli-win32-ia32-msvc@2.13.1':
+    resolution: {integrity: sha512-a3AwEh4b4Xd5cnfltTZU+IBLYJBpixAmzadGlZNr2BzjJ2ZRETpehE587ab0NYCt4LSnCaHEHtFPuI5SlRnu7w==}
     engines: {node: '>= 10'}
     cpu: [ia32]
     os: [win32]
 
-  '@tauri-apps/cli-win32-x64-msvc@2.13.0':
-    resolution: {integrity: sha512-IPcIRMjzAXgYTH+rQxFQFwrHu4/3txIA2ONNmQpWUCHXQgukazrPYJrKaMJSjDh83ysbusjsQ16Z89qhtxFNJA==}
+  '@tauri-apps/cli-win32-x64-msvc@2.13.1':
+    resolution: {integrity: sha512-FR5e6ti5NKQxoq8fZ3CIYHg+vXIToeLqoZrWmxFvL4RexfKSzdXvm/1ZBtjSYL6EEZoXqYGn/iLzxUT6CrHJFQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
 
-  '@tauri-apps/cli@2.13.0':
-    resolution: {integrity: sha512-NhPUU24BnPfofhfPlPCJFPHVG9sVq7B4V9zGCRXFEhXFeNnLtjwnHSDoiR3IXoJUumsKd/q6sNLsMr/rr88GBQ==}
+  '@tauri-apps/cli@2.13.1':
+    resolution: {integrity: sha512-vWZwWKQonYVj82KWxLXXfY4v6wao53t+yFaDvwe+widsox7UJ2yJlzM/RKPFRyjNABkg9RTG6m7QprmZuyHk7g==}
     engines: {node: '>= 10'}
     hasBin: true
 
@@ -1142,8 +1142,8 @@ packages:
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
-  caniuse-lite@1.0.30001832:
-    resolution: {integrity: sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==}
+  caniuse-lite@1.0.30001833:
+    resolution: {integrity: sha512-XJcnnYFV24XmwtjzSWuL0kXxIzVT7o7V3FQevoF/jfMn4AYLhr3FGXAzUwyS82mXyVW6X9i9rb4SgB/jUPPYFA==}
 
   chai@6.3.0:
     resolution: {integrity: sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==}
@@ -1347,7 +1347,7 @@ packages:
     resolution: {integrity: sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==}
     engines: {node: '>=18'}
 
-  node@runtime:26.15.0:
+  node@runtime:26.15.1:
     resolution:
       type: variations
       variants:
@@ -1355,9 +1355,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-LU4Gkh/r0e4TVq96a/sqVrJaGKZIqJ1gQebfvic4DMo=
+            integrity: sha256-7y03F482gtceMo/hva/NWWNMuqaGdd7Ltcm2Eo4CT/M=
             type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-aix-ppc64.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-aix-ppc64.tar.gz
           targets:
             - cpu: ppc64
               os: aix
@@ -1365,9 +1365,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-beYi3hCtG9ZqJdbV2c7wmq/JuZhaeeg9+g1S8Mk75AY=
+            integrity: sha256-YXNrZRmtzDFCq6Wnz/4HY811D5a1iifqTJXxCdn+ZRU=
             type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz
           targets:
             - cpu: arm64
               os: darwin
@@ -1375,9 +1375,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-TLe7LUdX8hFZNZWI00CnffMcYFWvSUjgiR3pEEdPfwY=
+            integrity: sha256-4Duu2evfdNmJh7/xM5hNNUZFis5Rf+ZmnG6ZX/DGGjI=
             type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-darwin-x64.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-darwin-x64.tar.gz
           targets:
             - cpu: x64
               os: darwin
@@ -1385,9 +1385,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-f+6DmyrE5fHtTPVsLkhLMX6cqOBreCn6ELpGWpglHmc=
+            integrity: sha256-RFy+IPjdEG2r1HDIG8sPd1hoTayB3Cto3/y4r23pJ7U=
             type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-arm64.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-arm64.tar.gz
           targets:
             - cpu: arm64
               os: linux
@@ -1395,9 +1395,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-198gjx1DonnLzp6qnmOypXlFZALvJ/gIi2TYctXQQLw=
+            integrity: sha256-LmljgyEDTlkxOzpfi57rm57vlkGCXMUNVqUWrg4pcEY=
             type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-ppc64le.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-ppc64le.tar.gz
           targets:
             - cpu: ppc64le
               os: linux
@@ -1405,9 +1405,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-GCuocbE0b8/d1D8JYRNUZMZpSGNmnYdvfoRjJWFsssQ=
+            integrity: sha256-bvfBCnX4yg2YNjnAiLaSqmohsZYNbcy6O4A0C4j8U7M=
             type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-s390x.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-s390x.tar.gz
           targets:
             - cpu: s390x
               os: linux
@@ -1415,9 +1415,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-EYXA8MgeSuAPMHt4OyLWSxXp9rBIZm419NfBmYCO+CA=
+            integrity: sha256-xz07ySrehxtdeh8yXet+pBFQOztwlLcYM/dWKlt78N0=
             type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-x64-musl.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-x64-musl.tar.gz
           targets:
             - cpu: x64
               os: linux
@@ -1426,9 +1426,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-pTH1wIFWgoUGyw2wKe8O1MRBFIKilhdjvLFAj/LbwMA=
+            integrity: sha256-GGa05aARbgBs3/1AwymAQpdgYTQG3xj6XokA79CmYs0=
             type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-x64.tar.gz
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-x64.tar.gz
           targets:
             - cpu: x64
               os: linux
@@ -1436,10 +1436,10 @@ packages:
             archive: zip
             bin:
               node: node.exe
-            integrity: sha256-vDFBlyUts1bZNvDj2cXm9/40QHadHjQ2CZTa6Zy98ys=
-            prefix: node-v26.15.0-win-arm64
+            integrity: sha256-QTGcwe0J/y7HhfzCM0OGfQPpR5xevtNUan+lD7Igcpo=
+            prefix: node-v26.15.1-win-arm64
             type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-win-arm64.zip
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-win-arm64.zip
           targets:
             - cpu: arm64
               os: win32
@@ -1447,10 +1447,10 @@ packages:
             archive: zip
             bin:
               node: node.exe
-            integrity: sha256-h5QhpMT8THelXI4SrB4drbPE1KUiktidhqhTRoupf1M=
-            prefix: node-v26.15.0-win-x64
+            integrity: sha256-0lR/EdX5udInxzrjLOfEfqms/fH+d0ISaJCcXgw33h4=
+            prefix: node-v26.15.1-win-x64
             type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-win-x64.zip
+            url: https://nodejs.org/download/release/v26.15.1/node-v26.15.1-win-x64.zip
           targets:
             - cpu: x64
               os: win32
@@ -1458,9 +1458,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-BifWknLw9qXgOathgYhqWPthwqTwH3mIwEOTVREzAIw=
+            integrity: sha256-J9QPfVuT7+3Xr1b8AO4eRkb/CjP2WT1ifBw7Hqa/0o8=
             type: binary
-            url: https://unofficial-builds.nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-arm64-musl.tar.gz
+            url: https://unofficial-builds.nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-arm64-musl.tar.gz
           targets:
             - cpu: arm64
               os: linux
@@ -1469,14 +1469,14 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-UzQB7aJdT1F9Zo0fk7xYbsoeEgyp1o+WZRj9QmjPo1I=
+            integrity: sha256-7+5PBk3KdEWxAod5SICGWBR3R9uUCo+gt4bGTFQ+N6Q=
             type: binary
-            url: https://unofficial-builds.nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-x64-musl.tar.gz
+            url: https://unofficial-builds.nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-x64-musl.tar.gz
           targets:
             - cpu: x64
               os: linux
               libc: musl
-    version: 26.15.0
+    version: 26.15.1
     hasBin: true
 
   obug@3.0.0:
@@ -1558,8 +1558,8 @@ packages:
     peerDependencies:
       seroval: ^1.8.0
 
-  seroval@1.9.1:
-    resolution: {integrity: sha512-sbu29ChyHTsd9QlGijwu1O89KPToJWudE2rIZAjybMd7jfZv3ZeWG2XUxhmI6JZPQityPb6MI0c6NmfqYuNfKg==}
+  seroval@1.9.3:
+    resolution: {integrity: sha512-m7QUncaWmhcYUdvla2I4v0jFtFe5FyFYNCtoprXpfL4fPG4Ic/cchbW0S0PITKLjSJndRXQJjfK9CVWim/MiVg==}
     engines: {node: '>=20'}
 
   shebang-command@2.0.0:
@@ -1575,8 +1575,8 @@ packages:
     peerDependencies:
       solid-js: '>=1.7.0 || ^2.0.0'
 
-  solid-js@2.0.5:
-    resolution: {integrity: sha512-NCckQA6aM+SJQqRJr8Cnb6l7xqKrwW1srq6Ebz09LH7cOFlj8lUxY9UmrnMjjzlPW2Ylq+hyyp+0f2hHyfN8lA==}
+  solid-js@2.0.6:
+    resolution: {integrity: sha512-DhF2/EuNONgW5WLzfqnNC6mdCD5ubSjBZjnj1SW5/8U+B+pPRL6jg6pv82uJHRjtyOT05otgF1vzai9SHk6Lxg==}
     engines: {node: '>=22.12.0'}
 
   source-map-js@1.3.0:
@@ -1998,32 +1998,32 @@ snapshots:
       '@solidjs/compiler-wasm32-wasi': 2.0.4
       '@solidjs/compiler-win32-x64-msvc': 2.0.4
 
-  '@solidjs/router@2.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5)':
+  '@solidjs/router@2.0.1(@solidjs/web@2.0.6(solid-js@2.0.6))(solid-js@2.0.6)':
     dependencies:
-      '@solidjs/web': 2.0.5(solid-js@2.0.5)
-      solid-js: 2.0.5
+      '@solidjs/web': 2.0.6(solid-js@2.0.6)
+      solid-js: 2.0.6
 
-  '@solidjs/signals@2.0.5': {}
+  '@solidjs/signals@2.0.6': {}
 
-  '@solidjs/vite-plugin@3.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(@testing-library/jest-dom@8.0.0(@testing-library/dom@10.4.2)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0))))(solid-js@2.0.5)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0))':
+  '@solidjs/vite-plugin@3.0.1(@solidjs/web@2.0.6(solid-js@2.0.6))(@testing-library/jest-dom@8.0.0(@testing-library/dom@10.4.2)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0))))(solid-js@2.0.6)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0))':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@solidjs/compiler': 2.0.4
-      '@solidjs/web': 2.0.5(solid-js@2.0.5)
+      '@solidjs/web': 2.0.6(solid-js@2.0.6)
       magic-string: 0.30.21
       merge-anything: 5.1.7
-      solid-js: 2.0.5
+      solid-js: 2.0.6
       vite: 8.4.4(@types/node@26.6.12)(jiti@2.7.0)
       vitefu: 1.1.4(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0))
     optionalDependencies:
       '@testing-library/jest-dom': 8.0.0(@testing-library/dom@10.4.2)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)))
 
-  '@solidjs/web@2.0.5(solid-js@2.0.5)':
+  '@solidjs/web@2.0.6(solid-js@2.0.6)':
     dependencies:
       csstype: 3.2.4
-      seroval: 1.9.1
-      seroval-plugins: 1.9.0(seroval@1.9.1)
-      solid-js: 2.0.5
+      seroval: 1.9.3
+      seroval-plugins: 1.9.0(seroval@1.9.3)
+      solid-js: 2.0.6
 
   '@tailwindcss/node@4.3.5':
     dependencies:
@@ -2096,52 +2096,52 @@ snapshots:
 
   '@tauri-apps/api@2.13.0': {}
 
-  '@tauri-apps/cli-darwin-arm64@2.13.0':
+  '@tauri-apps/cli-darwin-arm64@2.13.1':
     optional: true
 
-  '@tauri-apps/cli-darwin-x64@2.13.0':
+  '@tauri-apps/cli-darwin-x64@2.13.1':
     optional: true
 
-  '@tauri-apps/cli-linux-arm-gnueabihf@2.13.0':
+  '@tauri-apps/cli-linux-arm-gnueabihf@2.13.1':
     optional: true
 
-  '@tauri-apps/cli-linux-arm64-gnu@2.13.0':
+  '@tauri-apps/cli-linux-arm64-gnu@2.13.1':
     optional: true
 
-  '@tauri-apps/cli-linux-arm64-musl@2.13.0':
+  '@tauri-apps/cli-linux-arm64-musl@2.13.1':
     optional: true
 
-  '@tauri-apps/cli-linux-riscv64-gnu@2.13.0':
+  '@tauri-apps/cli-linux-riscv64-gnu@2.13.1':
     optional: true
 
-  '@tauri-apps/cli-linux-x64-gnu@2.13.0':
+  '@tauri-apps/cli-linux-x64-gnu@2.13.1':
     optional: true
 
-  '@tauri-apps/cli-linux-x64-musl@2.13.0':
+  '@tauri-apps/cli-linux-x64-musl@2.13.1':
     optional: true
 
-  '@tauri-apps/cli-win32-arm64-msvc@2.13.0':
+  '@tauri-apps/cli-win32-arm64-msvc@2.13.1':
     optional: true
 
-  '@tauri-apps/cli-win32-ia32-msvc@2.13.0':
+  '@tauri-apps/cli-win32-ia32-msvc@2.13.1':
     optional: true
 
-  '@tauri-apps/cli-win32-x64-msvc@2.13.0':
+  '@tauri-apps/cli-win32-x64-msvc@2.13.1':
     optional: true
 
-  '@tauri-apps/cli@2.13.0':
+  '@tauri-apps/cli@2.13.1':
     optionalDependencies:
-      '@tauri-apps/cli-darwin-arm64': 2.13.0
-      '@tauri-apps/cli-darwin-x64': 2.13.0
-      '@tauri-apps/cli-linux-arm-gnueabihf': 2.13.0
-      '@tauri-apps/cli-linux-arm64-gnu': 2.13.0
-      '@tauri-apps/cli-linux-arm64-musl': 2.13.0
-      '@tauri-apps/cli-linux-riscv64-gnu': 2.13.0
-      '@tauri-apps/cli-linux-x64-gnu': 2.13.0
-      '@tauri-apps/cli-linux-x64-musl': 2.13.0
-      '@tauri-apps/cli-win32-arm64-msvc': 2.13.0
-      '@tauri-apps/cli-win32-ia32-msvc': 2.13.0
-      '@tauri-apps/cli-win32-x64-msvc': 2.13.0
+      '@tauri-apps/cli-darwin-arm64': 2.13.1
+      '@tauri-apps/cli-darwin-x64': 2.13.1
+      '@tauri-apps/cli-linux-arm-gnueabihf': 2.13.1
+      '@tauri-apps/cli-linux-arm64-gnu': 2.13.1
+      '@tauri-apps/cli-linux-arm64-musl': 2.13.1
+      '@tauri-apps/cli-linux-riscv64-gnu': 2.13.1
+      '@tauri-apps/cli-linux-x64-gnu': 2.13.1
+      '@tauri-apps/cli-linux-x64-musl': 2.13.1
+      '@tauri-apps/cli-win32-arm64-msvc': 2.13.1
+      '@tauri-apps/cli-win32-ia32-msvc': 2.13.1
+      '@tauri-apps/cli-win32-x64-msvc': 2.13.1
 
   '@tauri-apps/plugin-shell@2.6.0':
     dependencies:
@@ -2282,7 +2282,7 @@ snapshots:
   autoprefixer@10.7.1(postcss@8.5.35):
     dependencies:
       browserslist: 4.29.6
-      caniuse-lite: 1.0.30001832
+      caniuse-lite: 1.0.30001833
       fraction.js: 5.3.4
       picocolors: 1.1.1
       postcss: 8.5.35
@@ -2293,12 +2293,12 @@ snapshots:
   browserslist@4.29.6:
     dependencies:
       baseline-browser-mapping: 2.11.44
-      caniuse-lite: 1.0.30001832
+      caniuse-lite: 1.0.30001833
       electron-to-chromium: 1.5.506
       node-releases: 2.0.69
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
-  caniuse-lite@1.0.30001832: {}
+  caniuse-lite@1.0.30001833: {}
 
   chai@6.3.0: {}
 
@@ -2437,7 +2437,7 @@ snapshots:
 
   node-releases@2.0.69: {}
 
-  node@runtime:26.15.0: {}
+  node@runtime:26.15.1: {}
 
   obug@3.0.0: {}
 
@@ -2544,11 +2544,11 @@ snapshots:
       '@rolldown/binding-win32-arm64-msvc': 1.5.0
       '@rolldown/binding-win32-x64-msvc': 1.5.0
 
-  seroval-plugins@1.9.0(seroval@1.9.1):
+  seroval-plugins@1.9.0(seroval@1.9.3):
     dependencies:
-      seroval: 1.9.1
+      seroval: 1.9.3
 
-  seroval@1.9.1: {}
+  seroval@1.9.3: {}
 
   shebang-command@2.0.0:
     dependencies:
@@ -2556,15 +2556,15 @@ snapshots:
 
   shebang-regex@3.0.0: {}
 
-  solid-icons@2.0.0(solid-js@2.0.5):
+  solid-icons@2.0.0(solid-js@2.0.6):
     dependencies:
-      solid-js: 2.0.5
+      solid-js: 2.0.6
 
-  solid-js@2.0.5:
+  solid-js@2.0.6:
     dependencies:
-      '@solidjs/signals': 2.0.5
-      seroval: 1.9.1
-      seroval-plugins: 1.9.0(seroval@1.9.1)
+      '@solidjs/signals': 2.0.6
+      seroval: 1.9.3
+      seroval-plugins: 1.9.0(seroval@1.9.3)
 
   source-map-js@1.3.0: {}
 

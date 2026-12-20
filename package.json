@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@solidjs/router": "^2.0.1",
-    "@solidjs/web": "^2.0.5",
+    "@solidjs/web": "^2.0.6",
     "@tauri-apps/api": "^2.13.0",
     "@tauri-apps/plugin-shell": "^2.6.0",
     "@testing-library/user-event": "^14.6.15",
@@ -22,12 +22,12 @@
     "otpauth": "^9.6.0",
     "qrcode-parser": "^2.1.3",
     "solid-icons": "^2.0.0",
-    "solid-js": "^2.0.5"
+    "solid-js": "^2.0.6"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
     "@tailwindcss/postcss": "^4.3.5",
-    "@tauri-apps/cli": "^2.13.0",
+    "@tauri-apps/cli": "^2.13.1",
     "@testing-library/jest-dom": "^8.0.0",
     "@types/css-modules": "^1.0.5",
     "autoprefixer": "^10.7.1",
@@ -60,7 +60,7 @@
     },
     "runtime": {
       "name": "node",
-      "version": "^26.15.0",
+      "version": "^26.15.1",
       "onFail": "download"
     }
   }
