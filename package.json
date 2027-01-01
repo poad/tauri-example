@@ -32,12 +32,12 @@
     "@types/css-modules": "^1.0.5",
     "autoprefixer": "^10.7.1",
     "cross-env": "^10.1.0",
-    "oxfmt": "^0.83.0",
-    "oxlint": "^1.98.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "browserslist": {
@@ -55,7 +55,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.30.1",
+      "version": "12.31.0",
       "onFail": "download"
     },
     "runtime": {
